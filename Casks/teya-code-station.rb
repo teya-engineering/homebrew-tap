@@ -1,6 +1,6 @@
 cask "teya-code-station" do
-  version "1.20.1"
-  sha256 "68cd0be3567241188774b6a43d2e3f469ece83109d48be3faa2dceb19ad0915c"
+  version "1.21.0"
+  sha256 "1f7471d10f9d788b594b92f54ad7fc9cda0532faa0c9c1a4a485bbca0fb0d7a7"
 
   url "https://github.com/teya-engineering/code-station/releases/download/v#{version}/TeyaCodeStation-#{version}.dmg"
   name "Teya Code Station"
