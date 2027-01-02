@@ -1,6 +1,6 @@
 cask "station-engine" do
-  version "1.23.2"
-  sha256 "bc3f31e22550349331498c0240b85c8ce95903125cb1730ac090aa504fa2a354"
+  version "1.24.0"
+  sha256 "b6e5002a6d2208671a1a73c340c5d55d442847d49fa6f97c50f516c8bb6a581e"
 
   url "https://github.com/teya-engineering/code-station/releases/download/v#{version}/station-engine-#{version}-macos-arm64.zip"
   name "Code Station engine"
